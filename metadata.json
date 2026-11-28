@@ -1,0 +1,6 @@
+{
+  "name": "Чорнило",
+  "description": "Літературна платформа для читання та публікації віршів, статей, книг і спілкування з авторами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
